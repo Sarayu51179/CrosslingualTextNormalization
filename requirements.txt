@@ -1,0 +1,10 @@
+transformers
+datasets
+sacremoses
+sentencepiece
+nltk
+rouge-score
+tqdm
+pandas
+kaggle
+torch

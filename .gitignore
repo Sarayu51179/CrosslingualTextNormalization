@@ -1,0 +1,49 @@
+
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Kaggle Credentials
+kaggle.json
+
+# Dataset Files
+*.zip
+*.csv
+code-mixed-text-dataset-hinglish/
+
+# Transformers Cache
+.cache/
+huggingface/
+~/.cache/huggingface/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# Temporary files
+*.tmp
